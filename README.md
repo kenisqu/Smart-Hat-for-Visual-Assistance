@@ -1,4 +1,4 @@
-# CS7470 Team 30 Project: Assistive Hat System
+#Team 30 Project: Assistive Hat System
 
 ## Overview
 
